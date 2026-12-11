@@ -3956,7 +3956,7 @@
   "settings.simple.billing.plan": "План",
   "settings.simple.group.typing": "Мова та введення",
   "settings.simple.language.partial": "Поки перекладено лише частину застосунку.",
-  "settings.simple.themes.followHint": "Слідує за комп’ютером: Daylight, коли світло, Midnight, коли темно.",
+  "settings.simple.themes.followHint": "Слідує за комп’ютером: Daylight, коли світло, Hive, коли темно.",
   "settings.talk.aria": "Говорити з MausBot з будь-якого застосунку",
   "settings.talk.failed": "Не вдалося змінити. Спробуйте ще раз.",
   "settings.talk.keyAria": "Клавіша для розмови",
