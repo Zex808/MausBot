@@ -63,7 +63,7 @@ function paint(): void {
       wearSkin(readSkin());
       return;
     }
-    const plainSkin = !theme.skin || theme.skin === "system" || theme.skin === THEME_SKINS.light || theme.skin === THEME_SKINS.dark;
+    const plainSkin = !theme.skin || theme.skin === "system" || theme.skin === THEME_SKINS.light || theme.skin === THEME_SKINS.dark || theme.skin === "midnight";
     const followsChoice = Boolean(theme.light && theme.dark) && plainSkin;
     const base: SkinChoice | undefined = followsChoice ? undefined : theme.skin ?? (theme.canvas ? THEME_SKINS[modeOf(theme.canvas)] : undefined);
     wearSkin(base ? resolveSkin(base) : readSkin());

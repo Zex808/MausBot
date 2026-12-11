@@ -49,7 +49,7 @@ it("follows the person's Light or dark choice when the theme has both a light an
 
 it("still wears the theme's own skin when it has no block for the other mode", async () => {
   expect(await wear({ name: "Night", skin: "midnight", dark: bothModes.dark }, "daylight")).toBe("midnight");
-  expect(await wear({ name: "Night", canvas: "#121212" }, "daylight")).toBe("midnight");
+  expect(await wear({ name: "Night", canvas: "#121212" }, "daylight")).toBe("hive");
   expect(await wear({ name: "Plain", accent: "#d97757" }, "midnight")).toBe("midnight");
   expect(await wear({ name: "Spooky", skin: "halloween", ...bothModes }, "daylight")).toBe("halloween");
 });
@@ -67,9 +67,9 @@ it("follows the system's light or dark change while a theme with both blocks is 
   const skins = await import("../skins");
   runtime.startTheme();
   skins.applySkinChoice("system");
-  expect(document.documentElement.dataset.skin).toBe("midnight");
+  expect(document.documentElement.dataset.skin).toBe("hive");
   expect(appColor()).toBe("#121212");
-  for (const [nowDark, skin, canvas] of [[false, "daylight", "#ffffff"], [true, "midnight", "#121212"]] as const) {
+  for (const [nowDark, skin, canvas] of [[false, "daylight", "#ffffff"], [true, "hive", "#121212"]] as const) {
     dark = nowDark;
     for (const listener of onChange) listener();
     expect(document.documentElement.dataset.skin).toBe(skin);

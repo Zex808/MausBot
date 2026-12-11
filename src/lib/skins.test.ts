@@ -68,11 +68,11 @@ describe("skins", () => {
     expect(PRIOR_INSTALL_SKIN).toBe("midnight");
   });
 
-  it("follows the computer between Daylight and Midnight by default", () => {
+  it("follows the computer between Daylight and Hive by default", () => {
     expect(DEFAULT_SKIN_CHOICE).toBe("system");
-    expect(THEME_SKINS).toEqual({ light: "daylight", dark: "midnight" });
+    expect(THEME_SKINS).toEqual({ light: "daylight", dark: "hive" });
     expect(resolveSkin("system", false)).toBe("daylight");
-    expect(resolveSkin("system", true)).toBe("midnight");
+    expect(resolveSkin("system", true)).toBe("hive");
     expect(resolveSkin("meadow", true)).toBe("meadow");
   });
 
