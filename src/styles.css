@@ -1114,6 +1114,69 @@
   --identity-chrome: #B3BAC4;
 }
 
+[data-skin="hive"] {
+  --code-color-scheme: dark;
+  --color-app: #0e121e;
+  --color-panel: #131827;
+  --color-frame: var(--color-panel);
+  --color-raised: #1b2236;
+  --color-raised-hover: #242c45;
+  --color-composer: #151b2c;
+  --color-composer-ring: #2b3554;
+  --color-card: #181f33;
+  --color-menu: #181f33;
+  --color-menu-hover: color-mix(in srgb, var(--color-raised) 70%, transparent);
+  --color-menu-active: var(--color-raised);
+  --color-inset: #101627;
+  --color-control: #202842;
+  --color-hairline: #2f3a5c;
+
+  --color-ink: #eef3fa;
+  --color-ink-secondary: #eef3faa8;
+  --color-ink-tertiary: #eef3fa91;
+
+  --color-accent: #3ec68c;
+  --color-accent-border: #5fd6a4;
+  --color-accent-text: #7fe3b8;
+  --color-focus: #abfd60;
+  --color-accent-ink: #03170f;
+  --color-bubble-user: #0e4a52;
+  --color-bubble-user-ink: #e8fffb;
+
+  --color-success: #4ade80;
+  --color-danger: #ff5f6d;
+  --color-danger-ink: #2a0508;
+  --color-success-ink: #052e16;
+  --color-warning: #f5a524;
+  --color-scrollbar: #2f3a5c;
+  --color-maus-line: #eef3fa;
+
+  --color-edge: #eef3fa0f;
+
+  --font-sans: "Geist Variable", -apple-system, BlinkMacSystemFont,
+    "Segoe UI", system-ui, sans-serif;
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 12px;
+  --radius-2xl: 14px;
+  --radius-3xl: 16px;
+  --radius-4xl: 18px;
+  --identity-green: #009957;
+  --identity-blue: #377FE6;
+  --identity-red: #D94B52;
+  --identity-orange: #E78531;
+  --identity-purple: #8e69ce;
+  --identity-cyan: #0EA5C6;
+  --identity-pink: #D84F8B;
+  --identity-yellow: #D8A729;
+  --identity-teal: #01A492;
+  --identity-coral: #E5634E;
+  --identity-silver: #A8ADB4;
+  --identity-chrome: #B3BAC4;
+}
+
 /* Every popover and menu in the menu tone, flat in Midnight and on a soft lift in Daylight. A popover's rim is its
    border, never a ring, so clearing box-shadow leaves the rim. */
 .popover-surface {

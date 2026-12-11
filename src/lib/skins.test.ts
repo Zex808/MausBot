@@ -100,11 +100,18 @@ describe("skins", () => {
     },
   );
 
-  it("adds Aurora last, dark, with its light field kept off the picker miniature", () => {
-    expect(SKIN_IDS.at(-1)).toBe("aurora");
+  it("adds Aurora, dark, with its light field kept off the picker miniature", () => {
+    expect(SKIN_IDS).toContain("aurora");
     expect(SKINS.find((s) => s.id === "aurora")?.name).toBe("Aurora");
     expect(css).toMatch(/\[data-skin="aurora"\] \{[^}]*--code-color-scheme: dark;/);
     expect(css).toMatch(/@scope \(\[data-skin="aurora"\]:not\(\[data-skin-preview\]\)\) to \(\[data-skin\]\)\s*\{\s*main\.bg-app\s*\{/);
+  });
+
+  it("adds Hive last, dark, in the HivəMind palette", () => {
+    expect(SKIN_IDS.at(-1)).toBe("hive");
+    expect(SKINS.find((s) => s.id === "hive")?.name).toBe("Hive");
+    expect(css).toMatch(/\[data-skin="hive"\] \{[^}]*--code-color-scheme: dark;/);
+    expect(css).toMatch(/\[data-skin="hive"\] \{[^}]*--color-accent: #3ec68c;/);
   });
 
   it("describes each skin exactly once", () => {
